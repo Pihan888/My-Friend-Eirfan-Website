@@ -1,0 +1,244 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<link rel="icon" type="image/png" href="e.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Home | Eirfan</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body id="top">
+
+    <!-- LOADING / PAGE PROGRESS -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+
+            <!-- LOGO -->
+            <a href="index.html" class="logo">
+                a little <span>about.</span>
+            </a>
+
+            <!-- MOBILE MENU BUTTON -->
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- NAVIGATION LINKS -->
+            <div class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="background.html">Background</a>
+                <a href="education.html">Education</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="contact.html">Contact</a>
+            </div>
+
+            <!-- THEME BUTTON -->
+            <button class="theme-toggle" id="themeToggle"
+                aria-label="Toggle dark mode"
+                title="Change theme">
+                ☾
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="container hero">
+
+            <!-- DECORATIVE ELEMENTS -->
+            <div class="hero-decoration decoration-one"></div>
+            <div class="hero-decoration decoration-two"></div>
+
+            <!-- HERO TEXT -->
+            <div class="hero-content" data-reveal>
+
+                <span class="section-label">
+                    ✿ Welcome to my little world
+                </span>
+
+                <h1>
+                    Meet<br>
+                    <span class="highlight-name">Eirfan.</span>
+                </h1>
+
+                <div class="typing-container">
+                    <span class="typing-text">
+                        A story waiting to be told.
+                    </span>
+                </div>
+
+                <p class="hero-description">
+                    A little collection of stories, memories
+                    and milestones. Get to know the person
+                    behind the smile.
+                </p>
+
+                <!-- BUTTONS -->
+                <div class="hero-buttons">
+
+                    <a href="background.html" class="button">
+                        Get to know me
+                        <span></span>
+                    </a>
+
+                    <a href="gallery.html" class="secondary-button">
+                        Explore my gallery
+                    </a>
+
+                </div>
+
+                <!-- SMALL INTRODUCTION -->
+                <div class="hero-note">
+                    <span class="note-line"></span>
+                    <span>A little page about a little life.</span>
+                </div>
+
+            </div>
+
+
+            <!-- PROFILE IMAGE -->
+            <div class="hero-image" data-reveal>
+
+                <div class="image-decoration"></div>
+
+                <div class="image-frame">
+
+                    <img
+                        src="eirfan1.jpeg"
+                        alt="Eirfan's Profile Picture"
+                        loading="eager"
+                    >
+
+                </div>
+
+                <!-- IMAGE CAPTION -->
+                <div class="image-caption">
+                    <span class="caption-icon">✿</span>
+                    <span>Simply, Eirfan</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM INTRODUCTION -->
+        <section class="welcome-section" data-reveal>
+
+            <div class="welcome-content">
+
+                <span class="section-label">
+                    A LITTLE SOMETHING ABOUT ME
+                </span>
+
+                <h2>
+                    Every person has a story.
+                    <span>Here's a little piece of mine.</span>
+                </h2>
+
+                <p>
+                    From my background to my education,
+                    and the memories I've collected along
+                    the way, this is a place where you can
+                    discover more about me.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUICK PAGE LINKS -->
+        <section class="quick-links container">
+
+            <div class="quick-link-card" data-reveal>
+                <span class="card-number">01</span>
+                <span class="card-icon">☘</span>
+                <h3> Background</h3>
+                <p>Discover a little more about who I am.</p>
+                <a href="background.html">Explore more →</a>
+            </div>
+
+            <div class="quick-link-card" data-reveal>
+                <span class="card-number">02</span>
+                <span class="card-icon">✎</span>
+                <h3> Education</h3>
+                <p>Take a look at my educational journey.</p>
+                <a href="education.html">Explore more →</a>
+            </div>
+
+            <div class="quick-link-card" data-reveal>
+                <span class="card-number">03</span>
+                <span class="card-icon">♡</span>
+                <h3> Gallery</h3>
+                <p>A collection of moments and memories.</p>
+                <a href="gallery.html">Explore more →</a>
+            </div>
+
+        </section>
+
+
+        <!-- PAGE NAVIGATION -->
+        <div class="page-navigation">
+
+            <a href="#" class="page-btn disabled"
+                aria-disabled="true">
+                ← Previous
+            </a>
+
+            <a href="background.html" class="page-btn">
+                Next: Background →
+            </a>
+
+        </div>
+
+    </main>
+
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" id="backToTop"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <a href="index.html" class="footer-logo">
+            a little <span>about.</span>
+        </a>
+
+        <p>© 2026 EIRFAN. Made with me. ♡</p>
+
+       
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
